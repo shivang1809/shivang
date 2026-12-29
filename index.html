@@ -4,13 +4,13 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Shivang Yadav — Developer</title>
-<meta name="description" content="Shivang Yadav is a developer working in Python and JavaScript — desktop tooling, small web apps, and the occasional cryptography experiment." />
+<meta name="description" content="Shivang Yadav is a developer working in Python and JavaScript — desktop applications, small web tools, and the occasional cipher." />
 <meta name="author" content="Shivang Yadav" />
-<meta name="theme-color" content="#07080a" />
+<meta name="theme-color" content="#0a0a0b" />
 
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Shivang Yadav — Developer" />
-<meta property="og:description" content="Python and JavaScript. Desktop tooling, small web apps, and the occasional cryptography experiment." />
+<meta property="og:description" content="Python and JavaScript. Desktop applications, small web tools, and the occasional cipher." />
 <meta property="og:url" content="https://shivangyadav.vercel.app" />
 <meta property="og:image" content="https://shivangyadav.vercel.app/og.png" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -18,7 +18,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
 <noscript>
   <style>
@@ -47,17 +47,17 @@
 
 <header class="site-header" id="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="Shivang Yadav, home">
-      <span class="brand-mark" aria-hidden="true">SY</span>
-      <span class="brand-text">shivang<span class="brand-dot">.</span>yadav</span>
+    <a class="brand" href="#top">
+      <span class="brand-name">Shivang Yadav</span>
+      <span class="brand-handle">@shivang1809</span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Primary">
-      <a href="#about"><span class="nav-num">01</span> About</a>
-      <a href="#work"><span class="nav-num">02</span> Work</a>
-      <a href="#ventures"><span class="nav-num">03</span> Ventures</a>
-      <a href="#toolbox"><span class="nav-num">04</span> Toolbox</a>
-      <a href="#contact"><span class="nav-num">05</span> Contact</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#toolbox">Toolbox</a>
+      <a href="#contact">Contact</a>
     </nav>
 
     <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
@@ -78,65 +78,57 @@
   </ul>
 </aside>
 
+<div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+<div class="cursor-ring cursor-ring--outer" id="cursor-ring-outer" aria-hidden="true"></div>
+
 <main id="main">
 
   <!-- ============ HERO ============ -->
   <section class="hero" id="top">
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="wrap hero-inner">
+    <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+        <p class="hero-kicker reveal">Developer — India</p>
 
-      <div class="hero-left">
-        <p class="eyebrow reveal">
-          <span class="status-dot" aria-hidden="true"></span>
-          Open to internships &amp; freelance work
-        </p>
-
-        <h1 class="hero-title reveal">
-          Shivang<br />
-          <span class="hero-title-2">Yadav</span>
-        </h1>
+        <h1 class="hero-title reveal">Shivang Yadav</h1>
 
         <p class="hero-lede reveal">
-          I build software that runs where the problem is — a desktop browser in Python,
-          a direct-download tool for Drive links, a chatbot that answers without a language model.
+          I build software that runs where the problem is — desktop applications in Python,
+          small web tools, and the occasional cipher.
         </p>
 
         <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="#work">See the work</a>
-          <a class="btn btn-ghost" href="https://github.com/shivang1809" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-solid" href="#work">See the work</a>
+          <a class="btn btn-outline" href="https://github.com/shivang1809" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-outline" href="mailto:shivangyadav36557@gmail.com">Email</a>
         </div>
       </div>
 
-      <div class="hero-right">
-        <div class="terminal reveal" aria-hidden="true">
-          <div class="terminal-bar">
-            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
-            <span class="terminal-title">~/shivang — zsh</span>
-          </div>
-          <div class="terminal-body">
-            <p><span class="prompt">$</span> whoami</p>
-            <p class="out">developer · python · javascript</p>
-            <p><span class="prompt">$</span> cat focus.txt</p>
-            <p class="out">building <span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span></p>
-            <p><span class="prompt">$</span> ls ~/work</p>
-            <p class="out">sbrows/&nbsp; pssc/&nbsp; tarkikx/&nbsp; pyexe-gui/</p>
-          </div>
-          <div class="terminal-status">
-            <span class="ts-left"><span class="ts-dot" aria-hidden="true"></span>open to work</span>
-            <span class="ts-right" id="clock">IST --:--</span>
-          </div>
-        </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+        <span class="scroll-cue-label">Scroll</span>
+        <span class="scroll-cue-line"><span class="scroll-cue-dot"></span></span>
+      </a>
 
-      </div>
-
-      <dl class="hero-stats reveal">
-        <div><dt>Since</dt><dd>2021</dd></div>
-        <div><dt>Public repos</dt><dd>19</dd></div>
-        <div><dt>Main stack</dt><dd>Python</dd></div>
+      <dl class="hero-facts reveal">
+        <div><dt>Available for</dt><dd>Internships &amp; freelance</dd></div>
+        <div><dt>Building since</dt><dd>2021</dd></div>
+        <div><dt>Main stack</dt><dd>Python · JavaScript</dd></div>
+        <div><dt>Based in</dt><dd>India</dd></div>
       </dl>
-
     </div>
   </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>Python</span><i>·</i><span>JavaScript</span><i>·</i><span>C</span><i>·</i><span>Java</span><i>·</i><span>PHP</span><i>·</i><span>PyQt6</span><i>·</i><span>Flask</span><i>·</i><span>Godot</span><i>·</i><span>Postgres</span><i>·</i><span>Linux</span><i>·</i><span>Git</span><i>·</i><span>Vercel</span><i>·</i>
+      </div>
+      <div class="marquee-group">
+        <span>Python</span><i>·</i><span>JavaScript</span><i>·</i><span>C</span><i>·</i><span>Java</span><i>·</i><span>PHP</span><i>·</i><span>PyQt6</span><i>·</i><span>Flask</span><i>·</i><span>Godot</span><i>·</i><span>Postgres</span><i>·</i><span>Linux</span><i>·</i><span>Git</span><i>·</i><span>Vercel</span><i>·</i>
+      </div>
+    </div>
+  </div>
 
   <!-- ============ ABOUT ============ -->
   <section class="section" id="about">
@@ -194,8 +186,7 @@
 
       <div class="work-grid">
 
-
-        <article class="project reveal" data-accent="mint">
+        <article class="project reveal">
           <div class="project-top">
             <span class="project-year">2026</span>
             <a class="project-link" href="https://github.com/shivang1809/SBrows" target="_blank" rel="noopener" aria-label="SBrows on GitHub">↗</a>
@@ -213,7 +204,7 @@
           </ul>
         </article>
 
-        <article class="project reveal" data-accent="cyan">
+        <article class="project reveal">
           <div class="project-top">
             <span class="project-year">2026</span>
             <a class="project-link" href="https://github.com/shivang1809/PSSC" target="_blank" rel="noopener" aria-label="PSSC on GitHub">↗</a>
@@ -232,7 +223,7 @@
           </ul>
         </article>
 
-        <article class="project reveal" data-accent="violet">
+        <article class="project reveal">
           <div class="project-top">
             <span class="project-year">2026</span>
             <a class="project-link" href="https://github.com/shivang1809/TarkikX" target="_blank" rel="noopener" aria-label="TarkikX on GitHub">↗</a>
@@ -250,7 +241,7 @@
           </ul>
         </article>
 
-        <article class="project reveal" data-accent="amber">
+        <article class="project reveal">
           <div class="project-top">
             <span class="project-year">2022</span>
             <a class="project-link" href="https://github.com/shivang1809/PyExe-GUI" target="_blank" rel="noopener" aria-label="PyExe-GUI on GitHub">↗</a>
@@ -265,14 +256,11 @@
           </p>
           <button class="project-toggle" type="button" aria-expanded="false">Read more</button>
           <ul class="tags">
-            <li>Python</li>
-            <li>Desktop</li>
-            <li>MIT</li>
+            <li>Python</li><li>Desktop</li><li>MIT</li>
           </ul>
         </article>
 
       </div>
-
 
       <p class="more reveal">
         Also on GitHub:
@@ -291,27 +279,27 @@
       </header>
 
       <div class="venture-list">
-        <article class="venture reveal" data-accent="cyan">
+        <article class="venture reveal">
           <h3><a href="https://ssbbaba.vercel.app" target="_blank" rel="noopener">SSBbaba <span class="venture-arrow">↗</span></a></h3>
           <p>A free practice platform for the SSB psychology tests — 100+ TAT pictures at the real 30-seconds-a-slide timing, and 240+ WAT words at 15 seconds each. No login, no paywall, built for defence aspirants prepping NDA, CDS and AFCAT.</p>
           <span class="venture-meta">Product · 2026</span>
         </article>
-        <article class="venture reveal" data-accent="rose">
+        <article class="venture reveal">
           <h3><a href="https://paybillsplitter.vercel.app" target="_blank" rel="noopener">SettleQuick <span class="venture-arrow">↗</span></a></h3>
           <p>A bill splitter and settlement ledger built for the Techfest, IIT Bombay hackathon — exact split maths, UPI QR so friends pay on the spot, and sticky-note memories you can export.</p>
           <span class="venture-meta">Product · 2026</span>
         </article>
-        <article class="venture reveal" data-accent="mint">
+        <article class="venture reveal">
           <h3><a href="https://smartestblogs.blogspot.com" target="_blank" rel="noopener">SmartestBlogs <span class="venture-arrow">↗</span></a></h3>
           <p>A blog covering technology, coding and gaming — my first attempt at writing for an audience rather than a compiler.</p>
           <span class="venture-meta">Editorial · 2021</span>
         </article>
-        <article class="venture reveal" data-accent="violet">
+        <article class="venture reveal">
           <h3>Codalk</h3>
           <p>A community where people post a query and get an answer from someone who has hit the same wall.</p>
           <span class="venture-meta">Community · 2021</span>
         </article>
-        <article class="venture reveal" data-accent="amber">
+        <article class="venture reveal">
           <h3><a href="https://downract.vercel.app" target="_blank" rel="noopener">Downract <span class="venture-arrow">↗</span></a></h3>
           <p>A download utility that outlived the version of me who wrote it. Still the project I point to when someone asks what I've shipped.</p>
           <span class="venture-meta">Product · 2022</span>
@@ -330,7 +318,7 @@
       </header>
 
       <div class="tool-grid">
-        <div class="tool-col reveal" data-accent="mint">
+        <div class="tool-col reveal">
           <h3 class="tool-head">Languages</h3>
           <ul class="chips">
             <li class="chip chip-strong"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg><span>Python</span></li>
@@ -344,7 +332,7 @@
           </ul>
         </div>
 
-        <div class="tool-col reveal" data-accent="cyan">
+        <div class="tool-col reveal">
           <h3 class="tool-head">Frameworks &amp; libraries</h3>
           <ul class="chips">
             <li class="chip chip-strong"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.693 3.162H3.33L0 6.49v14.348h20.671L24 17.51V3.162zM12.785 18.4l-1.562.728-1.35-2.217c-.196.057-.499.09-.924.09-1.579 0-2.683-.425-3.305-1.276-.622-.85-.932-2.2-.932-4.033 0-1.84.319-3.206.949-4.098.63-.892 1.726-1.341 3.288-1.341 1.562 0 2.658.441 3.28 1.333.63.883.94 2.25.94 4.098 0 1.219-.13 2.2-.384 2.945-.261.752-.679 1.325-1.268 1.718zm4.736-1.587c-.858 0-1.447-.196-1.766-.59-.32-.392-.483-1.136-.483-2.232v-3.534H14.11V9.051h1.162V6.843h1.644V9.05h2.094v1.415h-2.094v3.346c0 .622.05 1.03.14 1.227.09.204.326.303.695.303l1.243-.05.073 1.326c-.67.13-1.186.196-1.546.196zm-8.58-9.08c-.95 0-1.604.311-1.963.94-.352.63-.532 1.629-.532 3.011 0 1.374.172 2.364.515 2.953.344.589 1.006.892 1.98.892.973 0 1.628-.295 1.971-.876.335-.58.507-1.57.507-2.953 0-1.39-.172-2.396-.523-3.026-.352-.63-1.006-.94-1.955-.94Z"/></svg><span>PyQt6 / QtWebEngine</span></li>
@@ -355,7 +343,7 @@
           </ul>
         </div>
 
-        <div class="tool-col reveal" data-accent="violet">
+        <div class="tool-col reveal">
           <h3 class="tool-head">Tools &amp; platforms</h3>
           <ul class="chips">
             <li class="chip chip-strong"><svg class="chip-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></svg><span>Git</span></li>
@@ -374,7 +362,7 @@
   </section>
 
   <!-- ============ CONTACT ============ -->
-  <section class="section section-contact" id="contact">
+  <section class="section" id="contact">
     <div class="wrap">
       <header class="section-head reveal">
         <span class="section-num">05</span>
@@ -405,17 +393,13 @@
 </main>
 
 <button class="to-top" id="to-top" type="button" aria-label="Back to top">
-  <svg class="tt-svg" viewBox="0 0 44 44" aria-hidden="true">
-    <circle class="tt-track" cx="22" cy="22" r="19"></circle>
-    <circle class="tt-ring" id="tt-ring" cx="22" cy="22" r="19"></circle>
-  </svg>
-  <span class="tt-arrow" aria-hidden="true">↑</span>
+  <span aria-hidden="true">↑</span>
 </button>
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <p class="mono">© <span id="year">2026</span> Shivang Yadav</p>
-    <p class="mono footer-note">Hand-written HTML, CSS and JavaScript. No framework.</p>
+    <p>© <span id="year">2026</span> Shivang Yadav</p>
+    <p>Hand-written HTML, CSS and JavaScript. No framework.</p>
   </div>
 </footer>
 
